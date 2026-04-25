@@ -1,0 +1,112 @@
+{
+  "single_hand": {
+    "VideoQuality-rgb_directory": {
+      "item": "VideoQuality-rgb_directory",
+      "threshold": 1,
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": "RGB_Images directory not found"
+    },
+    "VideoFPS-rgb_directory": {
+      "item": "VideoFPS-rgb_directory",
+      "threshold": 1,
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": "RGB_Images directory not found"
+    },
+    "Trajectory_SamplingInterrupt": {
+      "item": "Trajectory_SamplingInterrupt",
+      "threshold": "dt<=1.0s",
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": "slam: missing | vive: missing"
+    },
+    "Frequency_Consistency": {
+      "item": "Frequency_Consistency",
+      "threshold": "--",
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": [
+        {
+          "source": "CLAMP",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "missing"
+        },
+        {
+          "source": "RGB_TS",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "missing"
+        },
+        {
+          "source": "SLAM",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "missing"
+        },
+        {
+          "source": "VIVE",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "missing"
+        }
+      ]
+    },
+    "Time_Sequence_Quality": {
+      "item": "Time_Sequence_Quality",
+      "threshold": "config",
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": [
+        {
+          "source": "RGB_TS",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "csv_read_error: [Errno 2] No such file or directory: '/media/lumos"
+        },
+        {
+          "source": "SLAM",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "txt_read_error: [Errno 2] No such file or directory: '/media/lumos"
+        },
+        {
+          "source": "CLAMP",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "txt_read_error: [Errno 2] No such file or directory: '/media/lumos"
+        },
+        {
+          "source": "VIVE",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "txt_read_error: [Errno 2] No such file or directory: '/media/lumos"
+        }
+      ]
+    },
+    "FilterBadData_StreamQuality": {
+      "item": "FilterBadData_StreamQuality",
+      "threshold": "bad_count==0",
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": {
+        "bad_count": 4,
+        "detail": {
+          "slam": [
+            "FILE_NOT_FOUND"
+          ],
+          "vive": [
+            "FILE_NOT_FOUND"
+          ],
+          "merged": [
+            "FILE_NOT_FOUND"
+          ],
+          "clamp": [
+            "FILE_NOT_FOUND"
+          ]
+        }
+      }
+    }
+  }
+}

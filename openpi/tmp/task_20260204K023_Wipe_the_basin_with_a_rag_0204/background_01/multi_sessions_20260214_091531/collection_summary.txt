@@ -1,0 +1,223 @@
+========================================
+多会话摄像头数据采集摘要（Buffered版本）
+========================================
+开始时间: 2026年 02月 14日 星期六 09:15:33 CST
+任务信息: [20260204K023] 抹布擦盆
+背景编号: background_01
+RGB帧数: 2100
+夹爪类型: 非平动夹爪 (pose_merge)
+设备模式: 双设备
+设备数量: 2
+计划会话数: 10
+会话间隔: 1秒
+摘要目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531
+ToF模式: off
+Python脚本: ./single_session_data_collector_buffered.py
+配置文件: ../start_process/config.json
+任务配置文件: ./tasks_config.json
+========================================
+
+设备信息:
+  设备 1:
+    XV序列号: 250801DR48FP25002065
+    Vive序列号: LHR_5640B041
+    设备标签: left_hand
+  设备 2:
+    XV序列号: 250801DR48FP25002319
+    Vive序列号: LHR_AE94B11E
+    设备标签: right_hand
+
+
+==========================================
+会话 1 信息:
+==========================================
+  开始时间: 2026年 02月 14日 星期六 09:15:33 CST
+  输出目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_001
+  结束时间: 2026年 02月 14日 星期六 09:16:22 CST
+  持续时间: 49秒
+  状态: 成功
+  数据验证: 通过
+  质量检查: 通过
+  数据目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_001/
+    ├─ left_hand_250801DR48FP25002065
+    ├─ right_hand_250801DR48FP25002319
+
+==========================================
+会话 2 信息:
+==========================================
+  开始时间: 2026年 02月 14日 星期六 09:16:24 CST
+  输出目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_002
+  结束时间: 2026年 02月 14日 星期六 09:17:13 CST
+  持续时间: 49秒
+  状态: 成功
+  数据验证: 通过
+  质量检查: 通过
+  数据目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_002/
+    ├─ left_hand_250801DR48FP25002065
+    ├─ right_hand_250801DR48FP25002319
+
+==========================================
+会话 3 信息:
+==========================================
+  开始时间: 2026年 02月 14日 星期六 09:17:15 CST
+  输出目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_003
+  结束时间: 2026年 02月 14日 星期六 09:18:04 CST
+  持续时间: 49秒
+  状态: 成功
+  数据验证: 通过
+  质量检查: 通过
+  数据目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_003/
+    ├─ left_hand_250801DR48FP25002065
+    ├─ right_hand_250801DR48FP25002319
+
+==========================================
+会话 4 信息:
+==========================================
+  开始时间: 2026年 02月 14日 星期六 09:24:54 CST
+  输出目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_004
+  结束时间: 2026年 02月 14日 星期六 09:25:44 CST
+  持续时间: 50秒
+  状态: 成功
+  数据验证: 通过
+  质量检查: 通过
+  数据目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_004/
+    ├─ left_hand_250801DR48FP25002065
+    ├─ right_hand_250801DR48FP25002319
+
+==========================================
+会话 5 信息:
+==========================================
+  开始时间: 2026年 02月 14日 星期六 09:25:46 CST
+  输出目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_005
+  结束时间: 2026年 02月 14日 星期六 09:26:34 CST
+  持续时间: 48秒
+  状态: 成功
+  数据验证: 通过
+  质量检查: 通过
+  数据目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_005/
+    ├─ left_hand_250801DR48FP25002065
+    ├─ right_hand_250801DR48FP25002319
+
+==========================================
+会话 6 信息:
+==========================================
+  开始时间: 2026年 02月 14日 星期六 09:26:37 CST
+  输出目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_006
+  结束时间: 2026年 02月 14日 星期六 09:27:27 CST
+  持续时间: 50秒
+  状态: 成功
+  数据验证: 通过
+  质量检查: 通过
+  数据目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_006/
+    ├─ left_hand_250801DR48FP25002065
+    ├─ right_hand_250801DR48FP25002319
+
+==========================================
+会话 7 信息:
+==========================================
+  开始时间: 2026年 02月 14日 星期六 09:27:29 CST
+  输出目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_007
+  结束时间: 2026年 02月 14日 星期六 09:28:18 CST
+  持续时间: 49秒
+  状态: 成功
+  数据验证: 通过
+  质量检查: 通过
+  数据目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_007/
+    ├─ left_hand_250801DR48FP25002065
+    ├─ right_hand_250801DR48FP25002319
+
+==========================================
+会话 8 信息:
+==========================================
+  开始时间: 2026年 02月 14日 星期六 09:28:20 CST
+  输出目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_008
+  结束时间: 2026年 02月 14日 星期六 09:29:09 CST
+  持续时间: 49秒
+  状态: 成功
+  数据验证: 通过
+  质量检查: 通过
+  数据目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_008/
+    ├─ left_hand_250801DR48FP25002065
+    ├─ right_hand_250801DR48FP25002319
+
+==========================================
+会话 9 信息:
+==========================================
+  开始时间: 2026年 02月 14日 星期六 09:29:14 CST
+  输出目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_009
+  结束时间: 2026年 02月 14日 星期六 09:30:04 CST
+  持续时间: 50秒
+  状态: 成功
+  数据验证: 通过
+  质量检查: 通过
+  数据目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_009/
+    ├─ left_hand_250801DR48FP25002065
+    ├─ right_hand_250801DR48FP25002319
+
+==========================================
+会话 10 信息:
+==========================================
+  开始时间: 2026年 02月 14日 星期六 09:30:06 CST
+  输出目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_010
+  结束时间: 2026年 02月 14日 星期六 09:30:55 CST
+  持续时间: 49秒
+  状态: 成功
+  数据验证: 通过
+  质量检查: 通过
+  数据目录: ./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/session_010/
+    ├─ left_hand_250801DR48FP25002065
+    ├─ right_hand_250801DR48FP25002319
+
+==========================================
+采集完成总结:
+==========================================
+完成时间: 2026年 02月 14日 星期六 09:30:56 CST
+成功会话数: 10
+失败会话数: 0
+总计划会话数: 10
+实际完成会话数: 10
+成功率: 100%
+
+数据目录结构:
+./Data/task_20260204K023_Wipe_the_basin_with_a_rag/background_01/multi_sessions_20260214_091531/
+├─ session_001/
+│  ├─ left_hand_250801DR48FP25002065/
+│  ├─ quality_report/
+│  ├─ right_hand_250801DR48FP25002319/
+├─ session_002/
+│  ├─ left_hand_250801DR48FP25002065/
+│  ├─ quality_report/
+│  ├─ right_hand_250801DR48FP25002319/
+├─ session_003/
+│  ├─ left_hand_250801DR48FP25002065/
+│  ├─ quality_report/
+│  ├─ right_hand_250801DR48FP25002319/
+├─ session_004/
+│  ├─ left_hand_250801DR48FP25002065/
+│  ├─ quality_report/
+│  ├─ right_hand_250801DR48FP25002319/
+├─ session_005/
+│  ├─ left_hand_250801DR48FP25002065/
+│  ├─ quality_report/
+│  ├─ right_hand_250801DR48FP25002319/
+├─ session_006/
+│  ├─ left_hand_250801DR48FP25002065/
+│  ├─ quality_report/
+│  ├─ right_hand_250801DR48FP25002319/
+├─ session_007/
+│  ├─ left_hand_250801DR48FP25002065/
+│  ├─ quality_report/
+│  ├─ right_hand_250801DR48FP25002319/
+├─ session_008/
+│  ├─ left_hand_250801DR48FP25002065/
+│  ├─ quality_report/
+│  ├─ right_hand_250801DR48FP25002319/
+├─ session_009/
+│  ├─ left_hand_250801DR48FP25002065/
+│  ├─ quality_report/
+│  ├─ right_hand_250801DR48FP25002319/
+├─ session_010/
+│  ├─ left_hand_250801DR48FP25002065/
+│  ├─ quality_report/
+│  ├─ right_hand_250801DR48FP25002319/
+└─ collection_summary.txt

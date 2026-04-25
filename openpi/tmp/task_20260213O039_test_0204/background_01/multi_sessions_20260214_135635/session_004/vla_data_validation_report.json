@@ -1,0 +1,332 @@
+{
+  "right_hand_250801DR48FP25002572": {
+    "VideoQuality-video_Resolution：": {
+      "item": "VideoQuality-video_Resolution：",
+      "threshold": ">=512x480",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": ">512x480"
+    },
+    "VideoQuality-video_Color_Channel：": {
+      "item": "VideoQuality-video_Color_Channel：",
+      "threshold": "8-bit RGB",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "8-bit RGB"
+    },
+    "VideoQuality-video_Color_OverExposure：": {
+      "item": "VideoQuality-video_Color_OverExposure：",
+      "threshold": "<=0.4",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "no overexposed frames"
+    },
+    "VideoQuality-video_Color_TooBright：": {
+      "item": "VideoQuality-video_Color_TooBright：",
+      "threshold": "<=0.05",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "too_bright_ratio=0.0000<0.05, mean_gray=0.00"
+    },
+    "VideoQuality-video_Color_TooDark：": {
+      "item": "VideoQuality-video_Color_TooDark：",
+      "threshold": "<=0.05",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "too_dark_ratio=0.0000<0.05, mean_gray=0.00"
+    },
+    "VideoQuality-video_Color_GreenScreen：": {
+      "item": "VideoQuality-video_Color_GreenScreen：",
+      "threshold": "<=0.3",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "no green screen frames"
+    },
+    "VideoQuality-video_Color_LowSaturation：": {
+      "item": "VideoQuality-video_Color_LowSaturation：",
+      "threshold": ">=500",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "exist low saturation frames"
+    },
+    "VideoQuality-video_Color_ColorShift：": {
+      "item": "VideoQuality-video_Color_ColorShift：",
+      "threshold": "<=0.1",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "no color shift frames"
+    },
+    "VideoQuality-video_whole_BlackWhite：": {
+      "item": "VideoQuality-video_whole_BlackWhite：",
+      "threshold": 0.001,
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "black_white_misjudge_rate=0.0<0.001"
+    },
+    "VideoFPS-Stability": {
+      "item": "VideoFPS-Stability",
+      "threshold": 2.0,
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "fps_range: -0.07 ~ 0.93 (relative to avg)"
+    },
+    "VideoFPS-min_fps_ok": {
+      "item": "VideoFPS-min_fps_ok",
+      "threshold": 20,
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "avg_fps: 60.07 fps | max_fps: 61 fps | min_fps: 60 fps"
+    },
+    "Trajectory_SamplingInterrupt": {
+      "item": "Trajectory_SamplingInterrupt",
+      "threshold": "dt<=1.0s",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": ""
+    },
+    "Frequency_Consistency": {
+      "item": "Frequency_Consistency",
+      "threshold": "--",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": [
+        {
+          "source": "CLAMP",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "RGB_TS",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "SLAM",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "VIVE",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    "Time_Sequence_Quality": {
+      "item": "Time_Sequence_Quality",
+      "threshold": "config",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": [
+        {
+          "source": "RGB_TS",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "SLAM",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "CLAMP",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "VIVE",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    "FilterBadData_StreamQuality": {
+      "item": "FilterBadData_StreamQuality",
+      "threshold": "bad_count==0",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "OK"
+    }
+  },
+  "left_hand_250801DR48FP25002672": {
+    "VideoQuality-video_Resolution：": {
+      "item": "VideoQuality-video_Resolution：",
+      "threshold": ">=512x480",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": ">512x480"
+    },
+    "VideoQuality-video_Color_Channel：": {
+      "item": "VideoQuality-video_Color_Channel：",
+      "threshold": "8-bit RGB",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "8-bit RGB"
+    },
+    "VideoQuality-video_Color_OverExposure：": {
+      "item": "VideoQuality-video_Color_OverExposure：",
+      "threshold": "<=0.4",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "no overexposed frames"
+    },
+    "VideoQuality-video_Color_TooBright：": {
+      "item": "VideoQuality-video_Color_TooBright：",
+      "threshold": "<=0.05",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "too_bright_ratio=0.0000<0.05, mean_gray=0.00"
+    },
+    "VideoQuality-video_Color_TooDark：": {
+      "item": "VideoQuality-video_Color_TooDark：",
+      "threshold": "<=0.05",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "too_dark_ratio=0.0000<0.05, mean_gray=0.00"
+    },
+    "VideoQuality-video_Color_GreenScreen：": {
+      "item": "VideoQuality-video_Color_GreenScreen：",
+      "threshold": "<=0.3",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "no green screen frames"
+    },
+    "VideoQuality-video_Color_LowSaturation：": {
+      "item": "VideoQuality-video_Color_LowSaturation：",
+      "threshold": ">=500",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "exist low saturation frames"
+    },
+    "VideoQuality-video_Color_ColorShift：": {
+      "item": "VideoQuality-video_Color_ColorShift：",
+      "threshold": "<=0.1",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "no color shift frames"
+    },
+    "VideoQuality-video_whole_BlackWhite：": {
+      "item": "VideoQuality-video_whole_BlackWhite：",
+      "threshold": 0.001,
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "black_white_misjudge_rate=0.0<0.001"
+    },
+    "VideoFPS-Stability": {
+      "item": "VideoFPS-Stability",
+      "threshold": 2.0,
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "fps_range: -0.04 ~ 0.96 (relative to avg)"
+    },
+    "VideoFPS-min_fps_ok": {
+      "item": "VideoFPS-min_fps_ok",
+      "threshold": 20,
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "avg_fps: 60.04 fps | max_fps: 61 fps | min_fps: 60 fps"
+    },
+    "Trajectory_SamplingInterrupt": {
+      "item": "Trajectory_SamplingInterrupt",
+      "threshold": "dt<=1.0s",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": ""
+    },
+    "Frequency_Consistency": {
+      "item": "Frequency_Consistency",
+      "threshold": "--",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": [
+        {
+          "source": "CLAMP",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "RGB_TS",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "SLAM",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "VIVE",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    "Time_Sequence_Quality": {
+      "item": "Time_Sequence_Quality",
+      "threshold": "config",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": [
+        {
+          "source": "RGB_TS",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "SLAM",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "CLAMP",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "VIVE",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    "FilterBadData_StreamQuality": {
+      "item": "FilterBadData_StreamQuality",
+      "threshold": "bad_count==0",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "OK"
+    }
+  },
+  "session_level": {
+    "FilterBadData_IntraArmPair": {
+      "item": "FilterBadData_IntraArmPair",
+      "threshold": "bad_count==0",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "OK"
+    },
+    "FilterBadData_InterArmPair": {
+      "item": "FilterBadData_InterArmPair",
+      "threshold": "bad_count==0",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "OK"
+    }
+  }
+}

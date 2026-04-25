@@ -1,0 +1,2 @@
+good: session_003, session_004, session_001, session_005
+bad: session_006, session_002

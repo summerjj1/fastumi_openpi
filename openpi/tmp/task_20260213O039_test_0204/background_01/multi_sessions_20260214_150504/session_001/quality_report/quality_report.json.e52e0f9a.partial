@@ -1,0 +1,205 @@
+{
+  "session_name": "session_001",
+  "session_path": "/media/lumos/GM7000/20260213/task_20260213O039_test_0204/background_01/multi_sessions_20260214_150504/session_001",
+  "layout_mode": "dual",
+  "analysis_time": "2026-02-24T10:36:51.751834",
+  "overall_pass": true,
+  "decision_reason": "所有检查通过",
+  "arm_decisions": {
+    "left": true,
+    "right": true
+  },
+  "arm_failures": {
+    "left": [],
+    "right": []
+  },
+  "merge_stats_paths": {
+    "left": "left_hand_250801DR48FP25002672/Merged_Trajectory/merge_stats.txt",
+    "right": "right_hand_250801DR48FP25002572/Merged_Trajectory/merge_stats.txt"
+  },
+  "dynamic_success": {
+    "violation_ratio": 0.0,
+    "success_threshold": 0.03,
+    "success_by_threshold": false
+  },
+  "thresholds": {
+    "max_speed_mps": 0.45,
+    "max_accel_mps2": 5,
+    "max_jerk_mps3": 2200.7266,
+    "max_angular_speed_rps": 2.5,
+    "max_angular_accel_rps2": 23,
+    "max_angular_jerk_rps3": 4000.4128,
+    "max_init_ratio": 0.15,
+    "max_last_ratio": 0.15,
+    "max_5cm_ratio": 0.15,
+    "position_near_zero_threshold_m": 0.005,
+    "gripper_static_threshold_theta": 0.001
+  },
+  "trajectory_analysis": [
+    {
+      "arm_name": "left",
+      "source_name": "merged",
+      "overall_pass": true,
+      "failure_reasons": [],
+      "kinematics": {
+        "speed_max_mps": 0.2910618526445375,
+        "speed_mean_mps": 0.07499419175704881,
+        "accel_max_mps2": 11.777714866360707,
+        "jerk_max_mps3": 624.554498237684,
+        "angular_speed_max_rps": 0.7444062389269299,
+        "angular_accel_max_rps2": 70.54329229890864,
+        "angular_jerk_max_rps3": 5074.018755563625
+      },
+      "checks": {
+        "speed": true,
+        "accel": true,
+        "jerk": true,
+        "angular_speed": true,
+        "angular_accel": true,
+        "angular_jerk": true,
+        "clamp": true,
+        "position": true,
+        "init_pos_dist": true,
+        "end_pos_dist": true,
+        "ratio": true,
+        "frame_displacement_slam": true,
+        "frame_displacement_vive": true
+      },
+      "clamp": {
+        "end_mean": null,
+        "end_std": null,
+        "static_ratio": null,
+        "pass": true
+      },
+      "position": {
+        "init_dist_from_zero_m": null,
+        "end_dist_from_zero_m": null,
+        "init_near_zero": false,
+        "end_near_zero": false,
+        "pass": true
+      },
+      "time_ratio": {
+        "init_ratio": null,
+        "last_ratio": null,
+        "init_5cm_ratio": null,
+        "last_5cm_ratio": null,
+        "pass": true
+      },
+      "adaptive": {
+        "applied": false,
+        "avg_curvature": 0.0
+      },
+      "data_quality": {
+        "valid_ratio": 1.0,
+        "jump_ratio": 0.0,
+        "static_ratio": 0.516575591985428
+      },
+      "frame_displacement": {
+        "slam": {
+          "threshold_m": 0.004,
+          "exceed_count": 0,
+          "total_frames": 13706,
+          "exceed_ratio": 0.0,
+          "max_displacement_m": 0.0007014443888749153,
+          "mean_displacement_m": 0.00014101352069042792,
+          "exceed_frame_indices": [],
+          "pass": true
+        },
+        "vive": {
+          "threshold_m": 0.007,
+          "exceed_count": 0,
+          "total_frames": 2744,
+          "exceed_ratio": 0.0,
+          "max_displacement_m": 0.002046417882637635,
+          "mean_displacement_m": 0.0007782594809368165,
+          "exceed_frame_indices": [],
+          "pass": true
+        }
+      }
+    },
+    {
+      "arm_name": "right",
+      "source_name": "merged",
+      "overall_pass": true,
+      "failure_reasons": [],
+      "kinematics": {
+        "speed_max_mps": 0.2874696269086781,
+        "speed_mean_mps": 0.05475594969178205,
+        "accel_max_mps2": 14.435751924606809,
+        "jerk_max_mps3": 734.5893299931793,
+        "angular_speed_max_rps": 1.2073017049909276,
+        "angular_accel_max_rps2": 47.71499640152408,
+        "angular_jerk_max_rps3": 2746.311348296286
+      },
+      "checks": {
+        "speed": true,
+        "accel": true,
+        "jerk": true,
+        "angular_speed": true,
+        "angular_accel": true,
+        "angular_jerk": true,
+        "clamp": true,
+        "position": true,
+        "init_pos_dist": true,
+        "end_pos_dist": true,
+        "ratio": true,
+        "frame_displacement_slam": true,
+        "frame_displacement_vive": true
+      },
+      "clamp": {
+        "end_mean": null,
+        "end_std": null,
+        "static_ratio": null,
+        "pass": true
+      },
+      "position": {
+        "init_dist_from_zero_m": null,
+        "end_dist_from_zero_m": null,
+        "init_near_zero": false,
+        "end_near_zero": false,
+        "pass": true
+      },
+      "time_ratio": {
+        "init_ratio": null,
+        "last_ratio": null,
+        "init_5cm_ratio": null,
+        "last_5cm_ratio": null,
+        "pass": true
+      },
+      "adaptive": {
+        "applied": false,
+        "avg_curvature": 0.0
+      },
+      "data_quality": {
+        "valid_ratio": 1.0,
+        "jump_ratio": 0.0,
+        "static_ratio": 0.6737149106817353
+      },
+      "frame_displacement": {
+        "slam": {
+          "threshold_m": 0.004,
+          "exceed_count": 0,
+          "total_frames": 13699,
+          "exceed_ratio": 0.0,
+          "max_displacement_m": 0.0007117470580188043,
+          "mean_displacement_m": 0.00010384668019328468,
+          "exceed_frame_indices": [],
+          "pass": true
+        },
+        "vive": {
+          "threshold_m": 0.007,
+          "exceed_count": 0,
+          "total_frames": 2742,
+          "exceed_ratio": 0.0,
+          "max_displacement_m": 0.0028883626846766654,
+          "mean_displacement_m": 0.0005767530818772619,
+          "exceed_frame_indices": [],
+          "pass": true
+        }
+      }
+    }
+  ],
+  "failures": {
+    "trajectory": []
+  }
+}

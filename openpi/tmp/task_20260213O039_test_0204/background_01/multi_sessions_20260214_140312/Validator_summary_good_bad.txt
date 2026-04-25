@@ -1,0 +1,2 @@
+good: 
+bad: session_001

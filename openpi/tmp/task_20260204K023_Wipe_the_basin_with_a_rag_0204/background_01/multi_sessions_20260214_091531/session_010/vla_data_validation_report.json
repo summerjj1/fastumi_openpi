@@ -1,0 +1,220 @@
+{
+  "left_hand_250801DR48FP25002065": {
+    "VideoQuality-video_file": {
+      "item": "VideoQuality-video_file",
+      "threshold": 1,
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": "Cannot open video"
+    },
+    "VideoFPS-Stability": {
+      "item": "VideoFPS-Stability",
+      "threshold": 2.0,
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "fps_range: -0.06 ~ 0.94 (relative to avg)"
+    },
+    "VideoFPS-min_fps_ok": {
+      "item": "VideoFPS-min_fps_ok",
+      "threshold": 20,
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "avg_fps: 60.06 fps | max_fps: 61 fps | min_fps: 60 fps"
+    },
+    "Trajectory_SamplingInterrupt": {
+      "item": "Trajectory_SamplingInterrupt",
+      "threshold": "dt<=1.0s",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": ""
+    },
+    "Frequency_Consistency": {
+      "item": "Frequency_Consistency",
+      "threshold": "--",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": [
+        {
+          "source": "CLAMP",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "RGB_TS",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "SLAM",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "VIVE",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    "Time_Sequence_Quality": {
+      "item": "Time_Sequence_Quality",
+      "threshold": "config",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": [
+        {
+          "source": "RGB_TS",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "SLAM",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "CLAMP",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "VIVE",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    "FilterBadData_StreamQuality": {
+      "item": "FilterBadData_StreamQuality",
+      "threshold": "bad_count==0",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "OK"
+    }
+  },
+  "right_hand_250801DR48FP25002319": {
+    "VideoQuality-video_file": {
+      "item": "VideoQuality-video_file",
+      "threshold": 1,
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": "Cannot open video"
+    },
+    "VideoFPS-Stability": {
+      "item": "VideoFPS-Stability",
+      "threshold": 2.0,
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "fps_range: -0.06 ~ 0.94 (relative to avg)"
+    },
+    "VideoFPS-min_fps_ok": {
+      "item": "VideoFPS-min_fps_ok",
+      "threshold": 20,
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "avg_fps: 60.06 fps | max_fps: 61 fps | min_fps: 60 fps"
+    },
+    "Trajectory_SamplingInterrupt": {
+      "item": "Trajectory_SamplingInterrupt",
+      "threshold": "dt<=1.0s",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": ""
+    },
+    "Frequency_Consistency": {
+      "item": "Frequency_Consistency",
+      "threshold": "--",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": [
+        {
+          "source": "CLAMP",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "RGB_TS",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "SLAM",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "VIVE",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    "Time_Sequence_Quality": {
+      "item": "Time_Sequence_Quality",
+      "threshold": "config",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": [
+        {
+          "source": "RGB_TS",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "SLAM",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "CLAMP",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "source": "VIVE",
+          "pass_rate": 1.0,
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    "FilterBadData_StreamQuality": {
+      "item": "FilterBadData_StreamQuality",
+      "threshold": "bad_count==0",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "OK"
+    }
+  },
+  "session_level": {
+    "FilterBadData_IntraArmPair": {
+      "item": "FilterBadData_IntraArmPair",
+      "threshold": "bad_count==0",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "OK"
+    },
+    "FilterBadData_InterArmPair": {
+      "item": "FilterBadData_InterArmPair",
+      "threshold": "bad_count==0",
+      "pass_rate": 1.0,
+      "passed": true,
+      "reason": "OK"
+    }
+  }
+}

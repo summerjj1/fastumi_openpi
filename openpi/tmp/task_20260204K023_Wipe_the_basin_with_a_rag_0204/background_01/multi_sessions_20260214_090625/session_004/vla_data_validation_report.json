@@ -1,0 +1,267 @@
+{
+  "left_hand_250801DR48FP25002065": {
+    "VideoQuality-timestamps.csv": {
+      "item": "VideoQuality-timestamps.csv",
+      "threshold": 1,
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": "timestamps.csv is empty (no columns)"
+    },
+    "VideoFPS-timestamps.csv": {
+      "item": "VideoFPS-timestamps.csv",
+      "threshold": 1,
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": "Unexpected error reading CSV: No columns to parse from file"
+    },
+    "Trajectory_SamplingInterrupt": {
+      "item": "Trajectory_SamplingInterrupt",
+      "threshold": "dt<=1.0s",
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": "slam: empty file | vive: empty file"
+    },
+    "Frequency_Consistency": {
+      "item": "Frequency_Consistency",
+      "threshold": "--",
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": [
+        {
+          "source": "CLAMP",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty file"
+        },
+        {
+          "source": "RGB_TS",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty file"
+        },
+        {
+          "source": "SLAM",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty file"
+        },
+        {
+          "source": "VIVE",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty file"
+        }
+      ]
+    },
+    "Time_Sequence_Quality": {
+      "item": "Time_Sequence_Quality",
+      "threshold": "config",
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": [
+        {
+          "source": "RGB_TS",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty_file"
+        },
+        {
+          "source": "SLAM",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty_file"
+        },
+        {
+          "source": "CLAMP",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty_file"
+        },
+        {
+          "source": "VIVE",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty_file"
+        }
+      ]
+    },
+    "FilterBadData_StreamQuality": {
+      "item": "FilterBadData_StreamQuality",
+      "threshold": "bad_count==0",
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": {
+        "bad_count": 4,
+        "detail": {
+          "slam": [
+            "LOAD_FAILED"
+          ],
+          "vive": [
+            "LOAD_FAILED"
+          ],
+          "merged": [
+            "LOAD_FAILED"
+          ],
+          "clamp": [
+            "LOAD_FAILED"
+          ]
+        }
+      }
+    }
+  },
+  "right_hand_250801DR48FP25002319": {
+    "VideoQuality-timestamps.csv": {
+      "item": "VideoQuality-timestamps.csv",
+      "threshold": 1,
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": "timestamps.csv is empty (no columns)"
+    },
+    "VideoFPS-timestamps.csv": {
+      "item": "VideoFPS-timestamps.csv",
+      "threshold": 1,
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": "Unexpected error reading CSV: No columns to parse from file"
+    },
+    "Trajectory_SamplingInterrupt": {
+      "item": "Trajectory_SamplingInterrupt",
+      "threshold": "dt<=1.0s",
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": "slam: empty file | vive: empty file"
+    },
+    "Frequency_Consistency": {
+      "item": "Frequency_Consistency",
+      "threshold": "--",
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": [
+        {
+          "source": "CLAMP",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty file"
+        },
+        {
+          "source": "RGB_TS",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty file"
+        },
+        {
+          "source": "SLAM",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty file"
+        },
+        {
+          "source": "VIVE",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty file"
+        }
+      ]
+    },
+    "Time_Sequence_Quality": {
+      "item": "Time_Sequence_Quality",
+      "threshold": "config",
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": [
+        {
+          "source": "RGB_TS",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty_file"
+        },
+        {
+          "source": "SLAM",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty_file"
+        },
+        {
+          "source": "CLAMP",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty_file"
+        },
+        {
+          "source": "VIVE",
+          "pass_rate": 0.0,
+          "passed": false,
+          "reason": "empty_file"
+        }
+      ]
+    },
+    "FilterBadData_StreamQuality": {
+      "item": "FilterBadData_StreamQuality",
+      "threshold": "bad_count==0",
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": {
+        "bad_count": 4,
+        "detail": {
+          "slam": [
+            "LOAD_FAILED"
+          ],
+          "vive": [
+            "LOAD_FAILED"
+          ],
+          "merged": [
+            "LOAD_FAILED"
+          ],
+          "clamp": [
+            "LOAD_FAILED"
+          ]
+        }
+      }
+    }
+  },
+  "session_level": {
+    "FilterBadData_IntraArmPair": {
+      "item": "FilterBadData_IntraArmPair",
+      "threshold": "bad_count==0",
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": {
+        "bad_count": 2,
+        "detail": {
+          "left/rgb_ts": [
+            "EMPTY_OR_LOAD_FAILED"
+          ],
+          "right/rgb_ts": [
+            "EMPTY_OR_LOAD_FAILED"
+          ]
+        }
+      }
+    },
+    "FilterBadData_InterArmPair": {
+      "item": "FilterBadData_InterArmPair",
+      "threshold": "bad_count==0",
+      "pass_rate": 0.0,
+      "passed": false,
+      "reason": {
+        "bad_count": 5,
+        "detail": {
+          "rgb": [
+            "EMPTY_OR_LOAD_FAILED"
+          ],
+          "slam": [
+            "EMPTY_OR_LOAD_FAILED"
+          ],
+          "vive": [
+            "EMPTY_OR_LOAD_FAILED"
+          ],
+          "merged": [
+            "EMPTY_OR_LOAD_FAILED"
+          ],
+          "clamp": [
+            "EMPTY_OR_LOAD_FAILED"
+          ]
+        }
+      }
+    }
+  }
+}

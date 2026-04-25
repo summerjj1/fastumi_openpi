@@ -1,0 +1,54 @@
+Session: session_004
+Path: /media/lumos/GM7000/20260213/task_20260213O039_test_0204/background_01/multi_sessions_20260214_150504/session_004
+Layout: dual
+Result: pass
+Device Summary: [left] pass; [right] pass
+Merged Status: [left] pass; [right] pass
+违规比例: 0.08% (阈值: 3.0%)
+Time: 2026-02-24T10:36:52.025759
+----------------------------------------------------------------------------------------------------
+
+[left] RGB平均频率: 60.04Hz | 阈值:60.0Hz±20% | pass
+[left] 轨迹/merged
+  speed_max: 0.3170m/s | 阈值:0.4500m/s | 超-29.6% | 超标点:3/2582(0.12%) | pass
+  accel_max: 20.8296m/s² | 阈值:5.0000m/s² | 超+316.6% | 超标点:3/2582(0.12%) | pass
+  jerk_max: 1041.35m/s³ | 阈值:2200.73m/s³ | 超-52.7% | pass
+  angular_speed_max: 0.5764rad/s | 阈值:2.5000rad/s | 超-76.9% | pass
+  angular_accel_max: 34.53rad/s² | 阈值:23.00rad/s² | 超+50.1% | 超标点:3/2582(0.12%) | pass
+  angular_jerk_max: 3093.97rad/s³ | 阈值:4000.41rad/s³ | 超-22.7% | pass
+  clamp_end: mean=0.00, std=0.00 | 期望:~88±1000.0或~19±1000.0 | pass
+  clamp_static_ratio: 0.0% (夹爪静止占比)
+  init_pos_dist: 0.0000m | 阈值:0.05m | 超-100.0% | pass
+  end_pos_dist: 0.0000m | 阈值:0.05m | 超-100.0% | pass
+  init_ratio: 0.0% | 阈值:15.0% | 超-100.0% | pass
+  last_ratio: 0.0% | 阈值:15.0% | 超-100.0% | pass
+  init_5cm_ratio: 0.0% | 阈值:15.0% | 超-100.0% | pass
+  last_5cm_ratio: 0.0% | 阈值:15.0% | 超-100.0% | pass
+
+  [帧间位移检测]
+    SLAM: 阈值=4.00mm | 超限帧数=0/13719 (0.00%) | 最大位移=0.79mm | 平均位移=0.14mm
+    VIVE: 阈值=7.00mm | 超限帧数=0/2748 (0.00%) | 最大位移=2.95mm | 平均位移=0.78mm
+[right] RGB平均频率: 60.08Hz | 阈值:60.0Hz±20% | pass
+[right] 轨迹/merged
+  speed_max: 0.2799m/s | 阈值:0.4500m/s | 超-37.8% | pass
+  accel_max: 12.4551m/s² | 阈值:5.0000m/s² | 超+149.1% | pass
+  jerk_max: 625.82m/s³ | 阈值:2200.73m/s³ | 超-71.6% | pass
+  angular_speed_max: 1.0488rad/s | 阈值:2.5000rad/s | 超-58.0% | pass
+  angular_accel_max: 69.75rad/s² | 阈值:23.00rad/s² | 超+203.3% | 超标点:14/1470(0.95%) | pass
+  angular_jerk_max: 5285.06rad/s³ | 阈值:4000.41rad/s³ | 超+32.1% | 超标点:1/1470(0.07%) | pass
+  clamp_end: mean=0.00, std=0.00 | 期望:~88±1000.0或~19±1000.0 | pass
+  clamp_static_ratio: 0.0% (夹爪静止占比)
+  init_pos_dist: 0.0000m | 阈值:0.05m | 超-100.0% | pass
+  end_pos_dist: 0.0000m | 阈值:0.05m | 超-100.0% | pass
+  init_ratio: 0.0% | 阈值:15.0% | 超-100.0% | pass
+  last_ratio: 0.0% | 阈值:15.0% | 超-100.0% | pass
+  init_5cm_ratio: 0.0% | 阈值:15.0% | 超-100.0% | pass
+  last_5cm_ratio: 0.0% | 阈值:15.0% | 超-100.0% | pass
+
+  [帧间位移检测]
+    SLAM: 阈值=4.00mm | 超限帧数=0/13718 (0.00%) | 最大位移=0.98mm | 平均位移=0.11mm
+    VIVE: 阈值=7.00mm | 超限帧数=0/2747 (0.00%) | 最大位移=2.75mm | 平均位移=0.60mm
+----------------------------------------------------------------------------------------------------
+
+
+  (No failures)
